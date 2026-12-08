@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ✚ CarePoint — Doctor Booking System
 
 A fully integrated, full-stack doctor booking system with a **React** frontend, **AngularJS** frontend, and a **Node.js / Express / MongoDB Atlas** backend.
@@ -264,3 +265,7 @@ curl -X POST http://localhost:5000/api/appointments \
 ---
 
 *Built with ❤️ — CarePoint 2026*
+=======
+# doctor-booking-system
+Doctor Booking System using React, AngularJS, Node.js, Express and MongoDB.
+>>>>>>> 4acc27fe0893a4d9c8d35102bd958ae68c800826
